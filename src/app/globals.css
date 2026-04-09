@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-gold: #D9A501;
+  --color-gold-light: #EBC147;
+  --color-gold-dark: #A37C00;
+  --color-dark: #0A0A0A;
+  --color-dark-gray: #1A1A1A;
+  --color-accent: #25D366;
+  --color-light: #F9F9F9;
+  --color-border: #E5E5E5;
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@layer base {
+  body {
+    @apply bg-light text-dark font-sans antialiased text-gray-900;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply tracking-tight font-medium;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-sm;
+  }
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
